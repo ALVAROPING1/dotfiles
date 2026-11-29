@@ -366,7 +366,3 @@ _launch=
 
 [services][org.kde.plasma.emojier.desktop]
 _launch=\tMeta+Ctrl+Alt+Shift+Space
-
-[services][org.kde.spectacle.desktop]
-CurrentMonitorScreenShot=
-OpenWithoutScreenshot=

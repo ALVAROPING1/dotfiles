@@ -9,4 +9,5 @@ useReleaseToCapture=true
 captureMode=5
 
 [ImageSave]
+imageFilenameTemplate=Screenshot_<yyyy><MM><dd>_<HH><mm><ss>
 imageSaveLocation=file:///home/alvaro/Imágenes/
