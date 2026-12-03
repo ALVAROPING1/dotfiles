@@ -12,8 +12,7 @@ wmclass=firefox
 wmclassmatch=1
 
 [General]
-count=4
-rules=f4db1737-b144-43cb-867e-2c5005859b3e,1aee8919-3e42-46bf-83c1-1c7df719f7d3,ccff8d1c-98a0-4ec1-a7b7-21a6bd7baf37,27afffb9-1850-44c2-a774-7bdb4050a732
+Order=f4db1737-b144-43cb-867e-2c5005859b3e,1aee8919-3e42-46bf-83c1-1c7df719f7d3,ccff8d1c-98a0-4ec1-a7b7-21a6bd7baf37,27afffb9-1850-44c2-a774-7bdb4050a732
 
 [ccff8d1c-98a0-4ec1-a7b7-21a6bd7baf37]
 Description=osu! disable v-sync
